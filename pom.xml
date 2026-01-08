@@ -79,39 +79,38 @@
 
     <build>
         <plugins>
-            <!-- Compiler Plugin -->
+
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.13.0</version>  <!-- UPDATED: Latest version -->
+                <version>3.13.0</version>
                 <configuration>
                     <encoding>UTF-8</encoding>
-                    <source>17</source>  <!-- UPDATED: Use Java 17 or higher -->
+                    <source>17</source>
                     <target>17</target>
                 </configuration>
             </plugin>
 
-            <!-- Surefire Plugin -->
+
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
-                <version>3.2.5</version>  <!-- UPDATED: Latest version -->
+                <version>3.2.5</version>
                 <configuration>
-                    <!-- PARALLEL EXECUTION -->
+
                     <parallel>methods</parallel>
-                    <threadCount>4</threadCount>  <!-- CHANGED: Fixed 4 threads instead of unlimited -->
+                    <threadCount>4</threadCount>
                     <perCoreThreadCount>false</perCoreThreadCount>
 
-                    <!-- FAILURE HANDLING -->
-                    <testFailureIgnore>false</testFailureIgnore>  <!-- CHANGED: Fail build on test failure -->
-                    <rerunFailingTestsCount>1</rerunFailingTestsCount>  <!-- ADDED: Retry failed tests once -->
 
-                    <!-- TEST SELECTION -->
+                    <testFailureIgnore>false</testFailureIgnore>
+                    <rerunFailingTestsCount>1</rerunFailingTestsCount>
+
+
                     <includes>
                         <include>**/TestRunner.java</include>
                     </includes>
 
-                    <!-- SYSTEM PROPERTIES -->
                     <systemPropertyVariables>
                         <cucumber.publish.quiet>true</cucumber.publish.quiet>
                     </systemPropertyVariables>
