@@ -10,6 +10,7 @@ public class DashboardPage {
     private WebDriver driver;
     private WebDriverWait wait;
     private By par = By.xpath("//*[@id=\"post-1235\"]/div/div[2]/div/div[2]/div/p[1]");
+     private By loginPar = By.xpath("//*[@id=\"post-1235\"]/div/div[2]/div/div[2]/div/p[2]");
 
     public DashboardPage(WebDriver driver){
         this.driver = driver;
@@ -18,6 +19,9 @@ public class DashboardPage {
 
     public String getParagraph(){
         return driver.findElement(par).getText();
+    }
+    public String getLoginParagraph(){
+        return driver.findElement(loginPar).getText();
     }
 
 }

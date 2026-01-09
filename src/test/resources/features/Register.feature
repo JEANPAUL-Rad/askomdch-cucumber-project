@@ -18,4 +18,4 @@ Feature: User registration
 
     Examples:
     |username|email_address|password|
-    |jeanpaul61|jean61@gmail.com|12345|
+    |jeanpaul68|jean68@gmail.com|12345|

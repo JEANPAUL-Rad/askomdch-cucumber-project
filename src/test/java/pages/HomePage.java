@@ -19,10 +19,11 @@ public class HomePage {
         return new RegisterPage(driver);
     }
 
-//    public LoginPage ClickAccountLinkButtonToLogin(){
-//        clickLinks("Account");
-//        return new LoginPage(driver);
-//    }
+    public LoginPage ClickAccountLinkButtonToLogin(){
+        clickLinks("Account");
+        return new LoginPage(driver);
+    }
+
 //
 //    public StorePage clickStoreLink(){
 //        clickLinks("Store");

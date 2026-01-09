@@ -53,8 +53,9 @@ public class RegisterSteps {
     }
     @Then("user should see welcome message")
     public void user_should_see_welcome_message() {
-    String message = dashboardPage.getParagraph();
-    assertTrue(message.contains("Hello"));
+        DashboardPage dashboardPage = new DashboardPage(context.getDriver());
+        String message = dashboardPage.getParagraph();
+        assertTrue(message.contains("Hello"));
     }
 
 
